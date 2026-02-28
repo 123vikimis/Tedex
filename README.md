@@ -1,0 +1,2 @@
+# Tedex
+Information sendex queries
